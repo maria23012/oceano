@@ -1,0 +1,14 @@
+<label>Selecciona tu animal favorito:</label><br>
+      <input type="radio" name="animal"> Delfín  
+      <input type="radio" name="animal"> Tortuga
+  <input type="radio" name="animal"> 	Beluga
+      <input type="radio" name="animal"> orca
+<input type="radio" name="animal"> tiburon ballena 
+      <input type="radio" name="animal">pez payaso
+<input type="radio" name="animal"> cachalote
+      <input type="radio" name="animal">ballena jorobada
+<input type="radio" name="animal"> El caballito de mar
+      <input type="radio" name="animal">Mantaraya
+<input type="radio" name="animal">   Raya
+      <input type="radio" name="animal">el pez globo
+<input type="radio" name="animal"> Pulpo<br><br>
